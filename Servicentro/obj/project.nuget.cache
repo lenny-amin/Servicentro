@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Y7HTtSYmDzU=",
+  "success": true,
+  "projectFilePath": "/Users/lenymartinez/Desktop/Servicentro/Servicentro/Servicentro.csproj",
+  "expectedPackageFiles": [
+    "/Users/lenymartinez/.nuget/packages/microsoft.aspnetcore.openapi/9.0.8/microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "/Users/lenymartinez/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
