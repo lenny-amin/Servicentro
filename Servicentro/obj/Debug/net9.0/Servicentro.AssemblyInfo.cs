@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Servicentro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fae0945b0aa215d65805b835e2ce569de325d8e7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Servicentro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Servicentro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
